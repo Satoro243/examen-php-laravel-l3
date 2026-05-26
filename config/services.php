@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    'labpay' => [
+        'api_key' => env('LABPAY_API_KEY'),
+        'api_url' => env('LABPAY_API_URL', 'https://api.labyrinthe-rdc.com'),
+        'mock' => env('LABPAY_MOCK', true),
+    ],
+
 ];
